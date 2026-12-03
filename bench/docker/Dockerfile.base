@@ -1,0 +1,38 @@
+# syntax=docker/dockerfile:1.7
+FROM python:3.14-slim-bookworm
+
+ARG CLAUDE_CODE_VERSION=2.1.332
+ARG CODEX_CLI_VERSION=0.172.0
+ARG SPECIFY_CLI_VERSION=1.4.5
+ARG NODE_MAJOR=25
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    PYTHONDONTWRITEBYTECODE=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      bash \
+      ca-certificates \
+      curl \
+      git \
+      gnupg \
+      ripgrep \
+    && mkdir -p /etc/apt/keyrings \
+    && curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key \
+       | gpg --dearmor -o /etc/apt/keyrings/nodesource.gpg \
+    && echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_${NODE_MAJOR}.x nodistro main" \
+       > /etc/apt/sources.list.d/nodesource.list \
+    && apt-get update && apt-get install -y --no-install-recommends nodejs \
+    && npm install -g \
+       "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}" \
+       "@openai/codex@${CODEX_CLI_VERSION}" \
+    && pip install --no-cache-dir uv pytest "specify-cli==${SPECIFY_CLI_VERSION}" \
+    && apt-get purge -y gnupg \
+    && apt-get autoremove -y \
+    && rm -rf /var/lib/apt/lists/* /root/.npm
+
+RUN useradd --create-home --uid 1000 --shell /bin/bash benchuser
+WORKDIR /workspace
+RUN chown -R benchuser:benchuser /workspace
+
+USER benchuser

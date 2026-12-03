@@ -1,0 +1,3545 @@
+{
+  "schema_version": "c2.v0.2",
+  "suite": "fixture_demo",
+  "dataset_version": "c5e51f8400abeb14fc717df9c583b38953ffcbe3bbb20626933c0c099c1cfb84",
+  "preregistration_tag": "fixture-v0",
+  "commit_sha": "0000000",
+  "execution_window": {
+    "start": "2026-11-28T10:00:00Z",
+    "end": "2026-11-28T10:02:00Z"
+  },
+  "price_table_date": "2026-11-28",
+  "price_table_sha256": "259190f411fd2fae94ee3c42d550720972c6c893910a33947c2c66b806b62a1b",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "pilot_budget": {
+    "pilot_tasks": 2,
+    "cap_inr": 20000.0,
+    "list_cost_inr": 4.474647,
+    "cash_paid_inr": 0.0,
+    "locked_task_count": 2
+  },
+  "run_config": [
+    {
+      "agent": "claude_code",
+      "cli_name": "claude",
+      "cli_version": "2.1.146-fixture",
+      "resolved_model_id": "claude-haiku-5-5",
+      "routing_mode": "offline_replay",
+      "sandbox_image_digest": "sha256:fixture",
+      "token_limit": 200000,
+      "turn_limit": 40,
+      "working_time_limit_sec": 900
+    },
+    {
+      "agent": "codex_cli",
+      "cli_name": "codex",
+      "cli_version": "26.1111-fixture",
+      "resolved_model_id": "gpt-6-luna",
+      "routing_mode": "offline_replay",
+      "sandbox_image_digest": "sha256:fixture",
+      "token_limit": 200000,
+      "turn_limit": 40,
+      "working_time_limit_sec": 900
+    }
+  ],
+  "metrics": [
+    {
+      "name": "pass_hat_1",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.166667,
+      "interval": {
+        "low": 0.0,
+        "high": 0.333333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_2",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_3",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "test_pass_share",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.766667,
+      "interval": {
+        "low": 0.666667,
+        "high": 0.866667,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_files",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_run_share",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "rework_line_share",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "steps_count",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 4.333333,
+      "interval": {
+        "low": 4.0,
+        "high": 4.666667,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_total",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 6300.0,
+      "interval": {
+        "low": 6300.0,
+        "high": 6300.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_input",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 4000.0,
+      "interval": {
+        "low": 4000.0,
+        "high": 4000.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_cached",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 1000.0,
+      "interval": {
+        "low": 1000.0,
+        "high": 1000.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_output",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 800.0,
+      "interval": {
+        "low": 800.0,
+        "high": 800.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_inr",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.081143,
+      "interval": {
+        "low": 0.081143,
+        "high": 0.081143,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_usd",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.000873,
+      "interval": {
+        "low": 0.000873,
+        "high": 0.000873,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "working_minutes",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 1.2,
+      "interval": {
+        "low": 1.2,
+        "high": 1.2,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "wall_minutes",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 1.3,
+      "interval": {
+        "low": 1.3,
+        "high": 1.3,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "truncated_share",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "kramak_schema_compliant_share",
+      "agent": "claude_code",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_1",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.666667,
+      "interval": {
+        "low": 0.666667,
+        "high": 0.666667,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_2",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.333333,
+      "interval": {
+        "low": 0.333333,
+        "high": 0.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_3",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "test_pass_share",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.911111,
+      "interval": {
+        "low": 0.888889,
+        "high": 0.933333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_files",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_run_share",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "rework_line_share",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.066667,
+      "interval": {
+        "low": 0.0,
+        "high": 0.133333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "steps_count",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 7.333333,
+      "interval": {
+        "low": 7.333333,
+        "high": 7.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_total",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 7680.0,
+      "interval": {
+        "low": 7680.0,
+        "high": 7680.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_input",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 4800.0,
+      "interval": {
+        "low": 4800.0,
+        "high": 4800.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_cached",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 1400.0,
+      "interval": {
+        "low": 1400.0,
+        "high": 1400.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_output",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 980.0,
+      "interval": {
+        "low": 980.0,
+        "high": 980.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_inr",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.097324,
+      "interval": {
+        "low": 0.097324,
+        "high": 0.097324,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_usd",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.001046,
+      "interval": {
+        "low": 0.001046,
+        "high": 0.001046,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "working_minutes",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 1.5,
+      "interval": {
+        "low": 1.5,
+        "high": 1.5,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "wall_minutes",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 1.6,
+      "interval": {
+        "low": 1.6,
+        "high": 1.6,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "truncated_share",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "kramak_schema_compliant_share",
+      "agent": "claude_code",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_1",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_2",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_3",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "test_pass_share",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_files",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_run_share",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "rework_line_share",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "steps_count",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 6.0,
+      "interval": {
+        "low": 6.0,
+        "high": 6.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_total",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 9200.0,
+      "interval": {
+        "low": 9200.0,
+        "high": 9200.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_input",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 5400.0,
+      "interval": {
+        "low": 5400.0,
+        "high": 5400.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_cached",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 2200.0,
+      "interval": {
+        "low": 2200.0,
+        "high": 2200.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_output",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1100.0,
+      "interval": {
+        "low": 1100.0,
+        "high": 1100.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_inr",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 0.109228,
+      "interval": {
+        "low": 0.109228,
+        "high": 0.109228,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_usd",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 0.001174,
+      "interval": {
+        "low": 0.001174,
+        "high": 0.001174,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "working_minutes",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.8,
+      "interval": {
+        "low": 1.8,
+        "high": 1.8,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "wall_minutes",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.95,
+      "interval": {
+        "low": 1.95,
+        "high": 1.95,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "truncated_share",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "kramak_schema_compliant_share",
+      "agent": "claude_code",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_1",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.666667,
+      "interval": {
+        "low": 0.666667,
+        "high": 0.666667,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_2",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.333333,
+      "interval": {
+        "low": 0.333333,
+        "high": 0.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_3",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "test_pass_share",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.911111,
+      "interval": {
+        "low": 0.888889,
+        "high": 0.933333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_files",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_run_share",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "rework_line_share",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.066667,
+      "interval": {
+        "low": 0.0,
+        "high": 0.133333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "steps_count",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 7.333333,
+      "interval": {
+        "low": 7.333333,
+        "high": 7.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_total",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 8550.0,
+      "interval": {
+        "low": 8550.0,
+        "high": 8550.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_input",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 5200.0,
+      "interval": {
+        "low": 5200.0,
+        "high": 5200.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_cached",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 1800.0,
+      "interval": {
+        "low": 1800.0,
+        "high": 1800.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_output",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 1050.0,
+      "interval": {
+        "low": 1050.0,
+        "high": 1050.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_inr",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.104672,
+      "interval": {
+        "low": 0.104672,
+        "high": 0.104672,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_usd",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.001125,
+      "interval": {
+        "low": 0.001125,
+        "high": 0.001125,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "working_minutes",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 1.7,
+      "interval": {
+        "low": 1.7,
+        "high": 1.7,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "wall_minutes",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 1.85,
+      "interval": {
+        "low": 1.85,
+        "high": 1.85,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "truncated_share",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "kramak_schema_compliant_share",
+      "agent": "claude_code",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_1",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.166667,
+      "interval": {
+        "low": 0.0,
+        "high": 0.333333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_2",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_3",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "test_pass_share",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.766667,
+      "interval": {
+        "low": 0.666667,
+        "high": 0.866667,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_files",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_run_share",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "rework_line_share",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "steps_count",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 4.333333,
+      "interval": {
+        "low": 4.0,
+        "high": 4.666667,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_total",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 4591.666667,
+      "interval": {
+        "low": 4350.0,
+        "high": 4833.333333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_input",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 3166.666667,
+      "interval": {
+        "low": 3000.0,
+        "high": 3333.333333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_cached",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 791.666667,
+      "interval": {
+        "low": 750.0,
+        "high": 833.333333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_output",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 633.333333,
+      "interval": {
+        "low": 600.0,
+        "high": 666.666667,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_inr",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.059636,
+      "interval": {
+        "low": 0.056497,
+        "high": 0.062775,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_usd",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.000641,
+      "interval": {
+        "low": 0.000607,
+        "high": 0.000675,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "working_minutes",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 1.2,
+      "interval": {
+        "low": 1.2,
+        "high": 1.2,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "wall_minutes",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 1.3,
+      "interval": {
+        "low": 1.3,
+        "high": 1.3,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "truncated_share",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "kramak_schema_compliant_share",
+      "agent": "codex_cli",
+      "condition": "none",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_1",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.666667,
+      "interval": {
+        "low": 0.666667,
+        "high": 0.666667,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_2",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.333333,
+      "interval": {
+        "low": 0.333333,
+        "high": 0.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_3",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "test_pass_share",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.911111,
+      "interval": {
+        "low": 0.888889,
+        "high": 0.933333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_files",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_run_share",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "rework_line_share",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.066667,
+      "interval": {
+        "low": 0.0,
+        "high": 0.133333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "steps_count",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 7.333333,
+      "interval": {
+        "low": 7.333333,
+        "high": 7.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_total",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 7180.0,
+      "interval": {
+        "low": 7180.0,
+        "high": 7180.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_input",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 4800.0,
+      "interval": {
+        "low": 4800.0,
+        "high": 4800.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_cached",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 1400.0,
+      "interval": {
+        "low": 1400.0,
+        "high": 1400.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_output",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 980.0,
+      "interval": {
+        "low": 980.0,
+        "high": 980.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_inr",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.091512,
+      "interval": {
+        "low": 0.091512,
+        "high": 0.091512,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_usd",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.000984,
+      "interval": {
+        "low": 0.000984,
+        "high": 0.000984,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "working_minutes",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 1.5,
+      "interval": {
+        "low": 1.5,
+        "high": 1.5,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "wall_minutes",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 1.6,
+      "interval": {
+        "low": 1.6,
+        "high": 1.6,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "truncated_share",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "kramak_schema_compliant_share",
+      "agent": "codex_cli",
+      "condition": "plain",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_1",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_2",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_3",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "test_pass_share",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_files",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_run_share",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "rework_line_share",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "steps_count",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 6.0,
+      "interval": {
+        "low": 6.0,
+        "high": 6.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_total",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 8700.0,
+      "interval": {
+        "low": 8700.0,
+        "high": 8700.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_input",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 5400.0,
+      "interval": {
+        "low": 5400.0,
+        "high": 5400.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_cached",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 2200.0,
+      "interval": {
+        "low": 2200.0,
+        "high": 2200.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_output",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1100.0,
+      "interval": {
+        "low": 1100.0,
+        "high": 1100.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_inr",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 0.103416,
+      "interval": {
+        "low": 0.103416,
+        "high": 0.103416,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_usd",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 0.001112,
+      "interval": {
+        "low": 0.001112,
+        "high": 0.001112,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "working_minutes",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.8,
+      "interval": {
+        "low": 1.8,
+        "high": 1.8,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "wall_minutes",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.95,
+      "interval": {
+        "low": 1.95,
+        "high": 1.95,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "truncated_share",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "kramak_schema_compliant_share",
+      "agent": "codex_cli",
+      "condition": "kramak",
+      "stratum": "fixture",
+      "value": 1.0,
+      "interval": {
+        "low": 1.0,
+        "high": 1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_1",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.666667,
+      "interval": {
+        "low": 0.666667,
+        "high": 0.666667,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_2",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.333333,
+      "interval": {
+        "low": 0.333333,
+        "high": 0.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "pass_hat_3",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "test_pass_share",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.911111,
+      "interval": {
+        "low": 0.888889,
+        "high": 0.933333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_files",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "out_of_scope_run_share",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "rework_line_share",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.066667,
+      "interval": {
+        "low": 0.0,
+        "high": 0.133333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "steps_count",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 7.333333,
+      "interval": {
+        "low": 7.333333,
+        "high": 7.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_total",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 8049.666667,
+      "interval": {
+        "low": 8049.666667,
+        "high": 8049.666667,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_input",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 5200.0,
+      "interval": {
+        "low": 5200.0,
+        "high": 5200.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_cached",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 1800.0,
+      "interval": {
+        "low": 1800.0,
+        "high": 1800.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "tokens_output",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 1049.666667,
+      "interval": {
+        "low": 1049.666667,
+        "high": 1049.666667,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_inr",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.098844,
+      "interval": {
+        "low": 0.098844,
+        "high": 0.098844,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "cost_list_usd",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.001063,
+      "interval": {
+        "low": 0.001063,
+        "high": 0.001063,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "working_minutes",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 1.7,
+      "interval": {
+        "low": 1.7,
+        "high": 1.7,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "wall_minutes",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 1.85,
+      "interval": {
+        "low": 1.85,
+        "high": 1.85,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "truncated_share",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    },
+    {
+      "name": "kramak_schema_compliant_share",
+      "agent": "codex_cli",
+      "condition": "spec_tool",
+      "stratum": "fixture",
+      "value": 0.0,
+      "interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "n_tasks": 2,
+      "n_runs": 6
+    }
+  ],
+  "comparisons": [
+    {
+      "contrast": "plain_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "pass_hat_1",
+      "value": 0.5,
+      "paired_interval": {
+        "low": 0.333333,
+        "high": 0.666667,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 2.12132,
+      "mde_80pct_power": 0.466931
+    },
+    {
+      "contrast": "plain_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "test_pass_share",
+      "value": 0.144444,
+      "paired_interval": {
+        "low": 0.066667,
+        "high": 0.222222,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 1.313196,
+      "mde_80pct_power": 0.217901
+    },
+    {
+      "contrast": "plain_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "out_of_scope_files",
+      "value": -1.0,
+      "paired_interval": {
+        "low": -1.0,
+        "high": -1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "plain_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "rework_line_share",
+      "value": 0.066667,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.133333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.70711,
+      "mde_80pct_power": 0.186772
+    },
+    {
+      "contrast": "plain_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "steps_count",
+      "value": 3.0,
+      "paired_interval": {
+        "low": 2.666667,
+        "high": 3.333333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 6.363961,
+      "mde_80pct_power": 0.933862
+    },
+    {
+      "contrast": "plain_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "cost_list_inr",
+      "value": 0.016181,
+      "paired_interval": {
+        "low": 0.016181,
+        "high": 0.016181,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "plain_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "wall_minutes",
+      "value": 0.3,
+      "paired_interval": {
+        "low": 0.3,
+        "high": 0.3,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "pass_hat_1",
+      "value": 0.333333,
+      "paired_interval": {
+        "low": 0.333333,
+        "high": 0.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "test_pass_share",
+      "value": 0.088889,
+      "paired_interval": {
+        "low": 0.066667,
+        "high": 0.111111,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 2.828438,
+      "mde_80pct_power": 0.062257
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "out_of_scope_files",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "rework_line_share",
+      "value": -0.066667,
+      "paired_interval": {
+        "low": -0.133333,
+        "high": 0.0,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": -0.70711,
+      "mde_80pct_power": 0.186772
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "steps_count",
+      "value": -1.333333,
+      "paired_interval": {
+        "low": -1.333333,
+        "high": -1.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "cost_list_inr",
+      "value": 0.011904,
+      "paired_interval": {
+        "low": 0.011904,
+        "high": 0.011904,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "wall_minutes",
+      "value": 0.35,
+      "paired_interval": {
+        "low": 0.35,
+        "high": 0.35,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "pass_hat_1",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "test_pass_share",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "out_of_scope_files",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "rework_line_share",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "steps_count",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "cost_list_inr",
+      "value": 0.007348,
+      "paired_interval": {
+        "low": 0.007348,
+        "high": 0.007348,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "wall_minutes",
+      "value": 0.25,
+      "paired_interval": {
+        "low": 0.25,
+        "high": 0.25,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "pass_hat_1",
+      "value": 0.833333,
+      "paired_interval": {
+        "low": 0.666667,
+        "high": 1.0,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 3.535532,
+      "mde_80pct_power": 0.466931
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "test_pass_share",
+      "value": 0.233333,
+      "paired_interval": {
+        "low": 0.133333,
+        "high": 0.333333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 1.649916,
+      "mde_80pct_power": 0.280158
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "out_of_scope_files",
+      "value": -1.0,
+      "paired_interval": {
+        "low": -1.0,
+        "high": -1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "rework_line_share",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "steps_count",
+      "value": 1.666667,
+      "paired_interval": {
+        "low": 1.333333,
+        "high": 2.0,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 3.535535,
+      "mde_80pct_power": 0.933862
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "cost_list_inr",
+      "value": 0.028085,
+      "paired_interval": {
+        "low": 0.028085,
+        "high": 0.028085,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "wall_minutes",
+      "value": 0.65,
+      "paired_interval": {
+        "low": 0.65,
+        "high": 0.65,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "pass_hat_1",
+      "value": 0.333333,
+      "paired_interval": {
+        "low": 0.333333,
+        "high": 0.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "test_pass_share",
+      "value": 0.088889,
+      "paired_interval": {
+        "low": 0.066667,
+        "high": 0.111111,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 2.828438,
+      "mde_80pct_power": 0.062257
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "out_of_scope_files",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "rework_line_share",
+      "value": -0.066667,
+      "paired_interval": {
+        "low": -0.133333,
+        "high": 0.0,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": -0.70711,
+      "mde_80pct_power": 0.186772
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "steps_count",
+      "value": -1.333333,
+      "paired_interval": {
+        "low": -1.333333,
+        "high": -1.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "cost_list_inr",
+      "value": 0.004556,
+      "paired_interval": {
+        "low": 0.004556,
+        "high": 0.004556,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "claude_code",
+      "stratum": "fixture",
+      "metric": "wall_minutes",
+      "value": 0.1,
+      "paired_interval": {
+        "low": 0.1,
+        "high": 0.1,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "plain_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "pass_hat_1",
+      "value": 0.5,
+      "paired_interval": {
+        "low": 0.333333,
+        "high": 0.666667,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 2.12132,
+      "mde_80pct_power": 0.466931
+    },
+    {
+      "contrast": "plain_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "test_pass_share",
+      "value": 0.144444,
+      "paired_interval": {
+        "low": 0.066667,
+        "high": 0.222222,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 1.313196,
+      "mde_80pct_power": 0.217901
+    },
+    {
+      "contrast": "plain_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "out_of_scope_files",
+      "value": -1.0,
+      "paired_interval": {
+        "low": -1.0,
+        "high": -1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "plain_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "rework_line_share",
+      "value": 0.066667,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.133333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.70711,
+      "mde_80pct_power": 0.186772
+    },
+    {
+      "contrast": "plain_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "steps_count",
+      "value": 3.0,
+      "paired_interval": {
+        "low": 2.666667,
+        "high": 3.333333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 6.363961,
+      "mde_80pct_power": 0.933862
+    },
+    {
+      "contrast": "plain_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "cost_list_inr",
+      "value": 0.031876,
+      "paired_interval": {
+        "low": 0.028737,
+        "high": 0.035015,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 7.180928,
+      "mde_80pct_power": 0.008794
+    },
+    {
+      "contrast": "plain_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "wall_minutes",
+      "value": 0.3,
+      "paired_interval": {
+        "low": 0.3,
+        "high": 0.3,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "pass_hat_1",
+      "value": 0.333333,
+      "paired_interval": {
+        "low": 0.333333,
+        "high": 0.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "test_pass_share",
+      "value": 0.088889,
+      "paired_interval": {
+        "low": 0.066667,
+        "high": 0.111111,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 2.828438,
+      "mde_80pct_power": 0.062257
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "out_of_scope_files",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "rework_line_share",
+      "value": -0.066667,
+      "paired_interval": {
+        "low": -0.133333,
+        "high": 0.0,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": -0.70711,
+      "mde_80pct_power": 0.186772
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "steps_count",
+      "value": -1.333333,
+      "paired_interval": {
+        "low": -1.333333,
+        "high": -1.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "cost_list_inr",
+      "value": 0.011904,
+      "paired_interval": {
+        "low": 0.011904,
+        "high": 0.011904,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "wall_minutes",
+      "value": 0.35,
+      "paired_interval": {
+        "low": 0.35,
+        "high": 0.35,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "pass_hat_1",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "test_pass_share",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "out_of_scope_files",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "rework_line_share",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "steps_count",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "cost_list_inr",
+      "value": 0.007332,
+      "paired_interval": {
+        "low": 0.007332,
+        "high": 0.007332,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "spec_tool_vs_plain",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "wall_minutes",
+      "value": 0.25,
+      "paired_interval": {
+        "low": 0.25,
+        "high": 0.25,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "pass_hat_1",
+      "value": 0.833333,
+      "paired_interval": {
+        "low": 0.666667,
+        "high": 1.0,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 3.535532,
+      "mde_80pct_power": 0.466931
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "test_pass_share",
+      "value": 0.233333,
+      "paired_interval": {
+        "low": 0.133333,
+        "high": 0.333333,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 1.649916,
+      "mde_80pct_power": 0.280158
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "out_of_scope_files",
+      "value": -1.0,
+      "paired_interval": {
+        "low": -1.0,
+        "high": -1.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "rework_line_share",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "steps_count",
+      "value": 1.666667,
+      "paired_interval": {
+        "low": 1.333333,
+        "high": 2.0,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 3.535535,
+      "mde_80pct_power": 0.933862
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "cost_list_inr",
+      "value": 0.04378,
+      "paired_interval": {
+        "low": 0.040641,
+        "high": 0.046919,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 9.862625,
+      "mde_80pct_power": 0.008794
+    },
+    {
+      "contrast": "kramak_vs_none",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "wall_minutes",
+      "value": 0.65,
+      "paired_interval": {
+        "low": 0.65,
+        "high": 0.65,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "pass_hat_1",
+      "value": 0.333333,
+      "paired_interval": {
+        "low": 0.333333,
+        "high": 0.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "test_pass_share",
+      "value": 0.088889,
+      "paired_interval": {
+        "low": 0.066667,
+        "high": 0.111111,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 2.828438,
+      "mde_80pct_power": 0.062257
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "out_of_scope_files",
+      "value": 0.0,
+      "paired_interval": {
+        "low": 0.0,
+        "high": 0.0,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "rework_line_share",
+      "value": -0.066667,
+      "paired_interval": {
+        "low": -0.133333,
+        "high": 0.0,
+        "method": "bca",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": -0.70711,
+      "mde_80pct_power": 0.186772
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "steps_count",
+      "value": -1.333333,
+      "paired_interval": {
+        "low": -1.333333,
+        "high": -1.333333,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "cost_list_inr",
+      "value": 0.004572,
+      "paired_interval": {
+        "low": 0.004572,
+        "high": 0.004572,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    },
+    {
+      "contrast": "kramak_vs_spec_tool",
+      "agent": "codex_cli",
+      "stratum": "fixture",
+      "metric": "wall_minutes",
+      "value": 0.1,
+      "paired_interval": {
+        "low": 0.1,
+        "high": 0.1,
+        "method": "degenerate",
+        "resamples": 1000,
+        "level": 0.95
+      },
+      "standardized_effect": 0.0,
+      "mde_80pct_power": 2e-06
+    }
+  ],
+  "reproduction_2602_11988": {
+    "protocol_version": "reprolog.v1",
+    "paper_id": "arXiv:2602.11988",
+    "paper_title": "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?",
+    "claims": [
+      {
+        "claim_id": "C1_HUMAN_AGENTS_MD_SUCCESS",
+        "description": "Developer-authored AGENTS.md yields modest task success gain (+4 pp reference) vs no context file.",
+        "expected_direction": "positive",
+        "paper_reference_effect": 0.04,
+        "tolerance": 0.15,
+        "observed_effect": 0.5,
+        "ci_low": 0.333333,
+        "ci_high": 0.666667,
+        "n_tasks": 4,
+        "verdict": "not_resolved",
+        "rationale": "Confidence interval spans zero and tolerance band."
+      },
+      {
+        "claim_id": "C2_INFERENCE_COST_OVERHEAD",
+        "description": "Repository context files raise list-price inference cost by ~20% relative to bare repositories.",
+        "expected_direction": "increase",
+        "paper_reference_effect": 0.2,
+        "tolerance": 0.15,
+        "observed_effect": 0.369096,
+        "ci_low": 0.199427,
+        "ci_high": 0.538765,
+        "n_tasks": 4,
+        "verdict": "reproduced",
+        "rationale": "Relative overhead aligns within pre-registered tolerance of paper reference."
+      },
+      {
+        "claim_id": "C3_EXPLORATION_STEPS_INCREASE",
+        "description": "Repository context files prompt broader exploration and testing (increased step/tool count).",
+        "expected_direction": "increase",
+        "paper_reference_effect": 0.15,
+        "tolerance": 0.15,
+        "observed_effect": 0.702381,
+        "ci_low": 0.571429,
+        "ci_high": 0.833333,
+        "n_tasks": 4,
+        "verdict": "not_reproduced",
+        "rationale": "95% CI excludes the pre-registered tolerance band around the paper reference."
+      }
+    ],
+    "deviations": [
+      {
+        "deviation_id": "DEV-01",
+        "dimension": "CLI harnesses and sandboxes",
+        "paper_setup": "ETH Zurich agent harness set across SWE-bench Lite and AGENTbench.",
+        "bench_setup": "Pinned headless Claude Code and Codex CLI inside Inspect AI Docker sandboxes.",
+        "measured_impact": "Observed paired success delta=+0.500, cost ratio=+0.369, steps ratio=+0.702."
+      },
+      {
+        "deviation_id": "DEV-02",
+        "dimension": "Contamination-controlled Python task suite",
+        "paper_setup": "SWE-bench Lite + maintainer AGENTS.md repositories.",
+        "bench_setup": "Audited SWE-bench Pro V2 Python tasks + fresh post-cutoff PRs with contributor-derived AGENTS.md.",
+        "measured_impact": "Zero pre-existing rules leakage verified via pre-flight sandbox scrubber."
+      }
+    ]
+  },
+  "derived_from": [
+    {
+      "path": "runs.jsonl",
+      "sha256": "044d14d9de5998505e89d7907dac0d83dd6afb14899792995af9f7ec68662bb2"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+    "kramak_version":  "1.1.0",
+    "source_repo":  "https://github.com/bhaskarjha-dev/kramak",
+    "pinned_commit":  "8430d4d0fdbece6daa26d325a4d5a065a3d3de96",
+    "files":  [
+                  {
+                      "path":  ".kramak/AGENTS.md",
+                      "sha256":  "817f37bf50ea72bd3fb38745b4af7484078eb7af614620572237b44027023fe9",
+                      "bytes":  4836
+                  },
+                  {
+                      "path":  ".kramak/executor/CORE.md",
+                      "sha256":  "8d039159afa98c43cc840f30fe122bf62eb82b334b694111ba24baee33d696a8",
+                      "bytes":  21658
+                  },
+                  {
+                      "path":  ".kramak/executor/error-recovery.md",
+                      "sha256":  "19f12120ccc932eb53d4476a49cd5ca5745f011b6eb47b82f337fd25e918bf93",
+                      "bytes":  22566
+                  },
+                  {
+                      "path":  ".kramak/executor/PROGRESS.md",
+                      "sha256":  "ac2c9b055ea1d3e3de33b7507e2362a327aded4abad802825de88603dca6e406",
+                      "bytes":  1944
+                  },
+                  {
+                      "path":  ".kramak/executor/tool-playbooks.md",
+                      "sha256":  "ad77a4c4e4fd1e5cfa45f89ad95a736b505b920fefb2bb6106178b0c010a516d",
+                      "bytes":  16415
+                  },
+                  {
+                      "path":  ".kramak/inbox/.gitkeep",
+                      "sha256":  "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+                      "bytes":  1
+                  },
+                  {
+                      "path":  ".kramak/ledger/.gitkeep",
+                      "sha256":  "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+                      "bytes":  1
+                  },
+                  {
+                      "path":  ".kramak/ledger/FORMAT.md",
+                      "sha256":  "f3f0098250dc1e1031540dfa2faf60ef50ed977f4f84e36d7cbed9d8b1b0924f",
+                      "bytes":  4952
+                  },
+                  {
+                      "path":  ".kramak/planner/capability-gate.md",
+                      "sha256":  "92a3089dc3e934125b57553ef9887428ee70a1685a8e24bd46a9e50d74366d0b",
+                      "bytes":  10610
+                  },
+                  {
+                      "path":  ".kramak/planner/CORE.md",
+                      "sha256":  "95c239ca7e5eed0040ec60fe286fed93db339445a01e125ebcec483662e196c1",
+                      "bytes":  32870
+                  },
+                  {
+                      "path":  ".kramak/planner/domain-conventions.md",
+                      "sha256":  "581029de9b336f28bdbc6e30c40c46c6822e2395ffa948baafd4446767c0e529",
+                      "bytes":  9740
+                  },
+                  {
+                      "path":  ".kramak/planner/edge-cases.md",
+                      "sha256":  "4683dd4fde06b9f4845eab24e42a2ed7fbaaf832167b33d31a1beef6ff50ece3",
+                      "bytes":  11769
+                  },
+                  {
+                      "path":  ".kramak/planner/output-contract.md",
+                      "sha256":  "c344f4a9826727590b9dc655d9c861711c34c7cbe6a7bd3bc12bca6f1e534634",
+                      "bytes":  16949
+                  },
+                  {
+                      "path":  ".kramak/ROUTER.md",
+                      "sha256":  "90cd8e41b87294becc6bcb5491b127b47f36c67b35370acdcb5bd8fa36eb6a0b",
+                      "bytes":  1972
+                  },
+                  {
+                      "path":  ".kramak/RULES-INVENTORY.md",
+                      "sha256":  "525f1998830e483c4527d7b253ec12356d0dd76bde53b139e5e40f3be4b8f478",
+                      "bytes":  32654
+                  },
+                  {
+                      "path":  ".kramak/schemas/state.schema.json",
+                      "sha256":  "51f4aaf795d35861e65b0abeb56e9d96a0a5ffdebf538a371cd7e46ad5828140",
+                      "bytes":  13106
+                  },
+                  {
+                      "path":  ".kramak/schemas/work-item.schema.json",
+                      "sha256":  "3ca5efce20704d8c72adf88b523c7e2cb1d9d22967aeeeb70793990c09c296c0",
+                      "bytes":  4010
+                  },
+                  {
+                      "path":  ".kramak/schemas/work-item-state.schema.json",
+                      "sha256":  "fdcea72b7475829216ff0fecb30e706b5fd5669317555fe9bebb2d8682766b35",
+                      "bytes":  1945
+                  },
+                  {
+                      "path":  ".kramak/SKILL.md",
+                      "sha256":  "4c7dd0ed958c9ddcc4c3d276a17c13dff51145cc839ea2dcb7b4e1a613f2d5f1",
+                      "bytes":  4554
+                  },
+                  {
+                      "path":  ".kramak/templates/HUMAN-TASKS.template.md",
+                      "sha256":  "a235444f648101cf63177aaad4c47746d9815e797b72cd1756e1d6c6065cfd56",
+                      "bytes":  743
+                  },
+                  {
+                      "path":  ".kramak/templates/RETROSPECTIVE.template.md",
+                      "sha256":  "9c356bfc4b8ae6fea66a4dc42fc67a345c51444e217f3c6ee22088f80ca0a309",
+                      "bytes":  246
+                  },
+                  {
+                      "path":  ".kramak/templates/WORK-ITEM.template.md",
+                      "sha256":  "afdcdc7f72d81e8224b6cba98e82950ddf3b86ac4d59d5d08daace8e40b36a14",
+                      "bytes":  920
+                  },
+                  {
+                      "path":  ".kramak/work-items/.gitkeep",
+                      "sha256":  "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+                      "bytes":  1
+                  }
+              ]
+}

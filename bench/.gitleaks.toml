@@ -1,0 +1,16 @@
+title = "Kramak Bench Gitleaks Config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Exclude gitignored virtualenvs, caches, and deterministic test placeholders"
+paths = [
+  '''.*[\\/]\.venv[\\/].*''',
+  '''.*\.venv[\\/].*''',
+  '''.*[\\/]\.pytest_cache[\\/].*''',
+  '''.*[\\/]\.ruff_cache[\\/].*''',
+  '''.*[\\/]\.hypothesis[\\/].*''',
+  '''.*[\\/]\.work[\\/].*''',
+  '''.*[\\/]results[\\/].*''',
+]

@@ -1,0 +1,33 @@
+{
+  "files": [
+    {
+      "path": "post_cutoff_ansible.jsonl",
+      "count": 7
+    },
+    {
+      "path": "post_cutoff_openlibrary_a.jsonl",
+      "count": 7
+    },
+    {
+      "path": "post_cutoff_openlibrary_b.jsonl",
+      "count": 6
+    },
+    {
+      "path": "swebench_pro_v2_ansible.jsonl",
+      "count": 6
+    },
+    {
+      "path": "swebench_pro_v2_openlibrary.jsonl",
+      "count": 6
+    }
+  ],
+  "total_tasks": 32,
+  "repos": [
+    "ansible/ansible",
+    "internetarchive/openlibrary"
+  ],
+  "strata": {
+    "post_cutoff": 20,
+    "swebench_pro_v2": 12
+  }
+}

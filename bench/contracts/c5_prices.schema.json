@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kramak.dev/contracts/c5_prices.schema.json",
+  "title": "KramakBenchPrices",
+  "description": "C5 dated list-price table keyed by resolved_model_id.",
+  "type": "object",
+  "required": ["schema_version", "effective_date", "fx_usd_inr", "fx_source", "models"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "c5.v0.3" },
+    "effective_date": { "type": "string", "format": "date" },
+    "fx_usd_inr": { "type": "number", "exclusiveMinimum": 0 },
+    "fx_source": { "type": "string", "minLength": 5 },
+    "models": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "provider",
+          "input_per_mtok_usd",
+          "cached_input_per_mtok_usd",
+          "cache_write_per_mtok_usd",
+          "output_per_mtok_usd",
+          "reasoning_per_mtok_usd",
+          "source"
+        ],
+        "properties": {
+          "provider": { "type": "string", "enum": ["anthropic", "openai", "bedrock"] },
+          "input_per_mtok_usd": { "type": "number", "minimum": 0 },
+          "cached_input_per_mtok_usd": { "type": "number", "minimum": 0 },
+          "cache_write_per_mtok_usd": { "type": "number", "minimum": 0 },
+          "output_per_mtok_usd": { "type": "number", "minimum": 0 },
+          "reasoning_per_mtok_usd": { "type": "number", "minimum": 0 },
+          "source": { "type": "string", "minLength": 5 }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

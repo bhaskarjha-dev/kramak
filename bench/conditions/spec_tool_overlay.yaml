@@ -1,0 +1,21 @@
+condition: spec_tool
+tool_name: "github-spec-kit"
+package_name: "specify-cli"
+pinned_version: "1.4.5"
+source_repo: "https://github.com/github/spec-kit"
+install_cmd: "uv tool install specify-cli==1.4.5"
+non_interactive_init:
+  claude_code: "specify init --here --force --non-interactive --integration claude"
+  codex_cli: "specify init --here --force --non-interactive --integration codex"
+install_steps:
+  - "Strip pre-existing instruction files"
+  - "Write base plain AGENTS.md for the target repository"
+  - "Run offline bundled specify init with pinned specify-cli==1.4.5"
+  - "Append concise spec-first directive to AGENTS.md instructing the agent to follow .specify/ memory, templates, and tasks workflow before editing code"
+manipulation_checks:
+  required_paths:
+    - "AGENTS.md"
+    - ".specify/"
+  required_substrings:
+    AGENTS.md:
+      - ".specify"

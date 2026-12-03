@@ -1,0 +1,59 @@
+schema_version: "c5.v0.3"
+effective_date: "2026-11-28"
+fx_usd_inr: 93.00
+fx_source: "NSE/RBI late-November 2026 USD-INR reference band (92.45-93.80)"
+
+models:
+  claude-haiku-5-5:
+    provider: anthropic
+    input_per_mtok_usd: 0.10
+    cached_input_per_mtok_usd: 0.01
+    cache_write_per_mtok_usd: 0.125
+    output_per_mtok_usd: 0.50
+    reasoning_per_mtok_usd: 0.50
+    source: "Anthropic Claude API list pricing (2026-11)"
+
+  claude-sonnet-5-5:
+    provider: anthropic
+    input_per_mtok_usd: 2.00
+    cached_input_per_mtok_usd: 0.10
+    cache_write_per_mtok_usd: 2.50
+    output_per_mtok_usd: 10.00
+    reasoning_per_mtok_usd: 10.00
+    source: "Anthropic Claude API list pricing (2026-11)"
+
+  claude-opus-5-5:
+    provider: anthropic
+    input_per_mtok_usd: 4.00
+    cached_input_per_mtok_usd: 0.20
+    cache_write_per_mtok_usd: 5.00
+    output_per_mtok_usd: 20.00
+    reasoning_per_mtok_usd: 20.00
+    source: "Anthropic Claude API list pricing (2026-11)"
+
+  gpt-6-luna:
+    provider: openai
+    input_per_mtok_usd: 0.10
+    cached_input_per_mtok_usd: 0.01
+    cache_write_per_mtok_usd: 0.125
+    output_per_mtok_usd: 0.50
+    reasoning_per_mtok_usd: 0.50
+    source: "OpenAI API list pricing (2026-11)"
+
+  gpt-6.2-sol:
+    provider: openai
+    input_per_mtok_usd: 2.00
+    cached_input_per_mtok_usd: 0.10
+    cache_write_per_mtok_usd: 2.50
+    output_per_mtok_usd: 10.00
+    reasoning_per_mtok_usd: 10.00
+    source: "OpenAI API list pricing (2026-11)"
+
+  gpt-6.2-astra:
+    provider: openai
+    input_per_mtok_usd: 8.00
+    cached_input_per_mtok_usd: 0.40
+    cache_write_per_mtok_usd: 10.00
+    output_per_mtok_usd: 40.00
+    reasoning_per_mtok_usd: 40.00
+    source: "OpenAI API list pricing (2026-11)"

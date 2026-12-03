@@ -1,0 +1,23 @@
+condition: kramak
+version: "1.1.0"
+source_repo: "https://github.com/bhaskarjha-dev/kramak"
+pinned_commit: "8430d4d0fdbece6daa26d325a4d5a065a3d3de96"
+pinned_tag: "v1.1.0"
+schema_dir: "contracts/kramak_v1_1_0"
+install_steps:
+  - "Strip pre-existing instruction files (AGENTS.md, CLAUDE.md, GEMINI.md, .cursorrules, .kramak/, .specify/)"
+  - "Write base plain AGENTS.md for the target repository"
+  - "Copy pinned .kramak/ specification tree into sandbox workspace root"
+  - "Append Path A 2-line hook to AGENTS.md: 'Before taking action, read [.kramak/ROUTER.md](.kramak/ROUTER.md) and follow the active state in `.kramak/state.json`.'"
+  - "Initialize .kramak/state.json with phase='bootstrap' validated against state.schema.json"
+  - "When agent=claude_code, write CLAUDE.md importing @AGENTS.md and @.kramak/AGENTS.md with .kramak/ROUTER.md dispatch rules"
+manipulation_checks:
+  required_paths:
+    - "AGENTS.md"
+    - ".kramak/ROUTER.md"
+    - ".kramak/schemas/state.schema.json"
+    - ".kramak/schemas/work-item.schema.json"
+  required_substrings:
+    AGENTS.md:
+      - ".kramak/ROUTER.md"
+      - ".kramak/state.json"

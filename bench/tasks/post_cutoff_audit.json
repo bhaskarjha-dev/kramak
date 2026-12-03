@@ -1,0 +1,770 @@
+[
+  {
+    "task_id": "ansible__ansible-87130",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87129",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87935",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87909",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_python_source_delta"
+  },
+  {
+    "task_id": "ansible__ansible-87900",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_python_source_delta"
+  },
+  {
+    "task_id": "ansible__ansible-87908",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87907",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87906",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87905",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87904",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87896",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87902",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87884",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87890",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87972",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "non_code_release_or_docs_pr"
+  },
+  {
+    "task_id": "ansible__ansible-87971",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "non_code_release_or_docs_pr"
+  },
+  {
+    "task_id": "ansible__ansible-87970",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "non_code_release_or_docs_pr"
+  },
+  {
+    "task_id": "ansible__ansible-87967",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "non_code_release_or_docs_pr"
+  },
+  {
+    "task_id": "ansible__ansible-87968",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "non_code_release_or_docs_pr"
+  },
+  {
+    "task_id": "ansible__ansible-87969",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "non_code_release_or_docs_pr"
+  },
+  {
+    "task_id": "ansible__ansible-87954",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87866",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87892",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_new_pytest_symbols"
+  },
+  {
+    "task_id": "ansible__ansible-87887",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_python_source_delta"
+  },
+  {
+    "task_id": "ansible__ansible-87927",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87928",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87944",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_new_pytest_symbols"
+  },
+  {
+    "task_id": "ansible__ansible-87945",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_new_pytest_symbols"
+  },
+  {
+    "task_id": "ansible__ansible-87946",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_new_pytest_symbols"
+  },
+  {
+    "task_id": "ansible__ansible-87886",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_python_source_delta"
+  },
+  {
+    "task_id": "ansible__ansible-87741",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_new_pytest_symbols"
+  },
+  {
+    "task_id": "ansible__ansible-87943",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_new_pytest_symbols"
+  },
+  {
+    "task_id": "ansible__ansible-87885",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87831",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "non_code_release_or_docs_pr"
+  },
+  {
+    "task_id": "ansible__ansible-87901",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_python_source_delta"
+  },
+  {
+    "task_id": "ansible__ansible-87776",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_new_pytest_symbols"
+  },
+  {
+    "task_id": "ansible__ansible-87937",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87936",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87718",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_new_pytest_symbols"
+  },
+  {
+    "task_id": "ansible__ansible-87717",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_new_pytest_symbols"
+  },
+  {
+    "task_id": "ansible__ansible-87716",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_python_source_delta"
+  },
+  {
+    "task_id": "ansible__ansible-87714",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_python_source_delta"
+  },
+  {
+    "task_id": "ansible__ansible-87715",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_python_source_delta"
+  },
+  {
+    "task_id": "ansible__ansible-87874",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87919",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87817",
+    "repo": "ansible/ansible",
+    "accepted": true,
+    "reason": "accepted_post_cutoff_metadata"
+  },
+  {
+    "task_id": "ansible__ansible-87873",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_python_source_delta"
+  },
+  {
+    "task_id": "ansible__ansible-87932",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87871",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_python_source_delta"
+  },
+  {
+    "task_id": "ansible__ansible-87931",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87869",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87729",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_new_pytest_symbols"
+  },
+  {
+    "task_id": "ansible__ansible-87912",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87870",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "ansible__ansible-87842",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_new_pytest_symbols"
+  },
+  {
+    "task_id": "ansible__ansible-87863",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "no_python_source_delta"
+  },
+  {
+    "task_id": "ansible__ansible-87862",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "ansible__ansible-87860",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "ansible__ansible-87861",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "ansible__ansible-87859",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "ansible__ansible-87858",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "ansible__ansible-87857",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "ansible__ansible-87781",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "non_code_release_or_docs_pr"
+  },
+  {
+    "task_id": "ansible__ansible-87780",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "non_code_release_or_docs_pr"
+  },
+  {
+    "task_id": "ansible__ansible-87779",
+    "repo": "ansible/ansible",
+    "accepted": false,
+    "reason": "non_code_release_or_docs_pr"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14767",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "non_code_release_or_docs_pr"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14744",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14768",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14743",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14766",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14765",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14764",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14763",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14762",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14761",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14760",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14759",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14740",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14741",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14747",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14746",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14734",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14738",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14742",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14708",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14737",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14739",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14735",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14383",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14722",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14733",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14732",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14506",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14724",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14730",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14729",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14725",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14727",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14721",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14710",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14720",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14719",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14716",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14715",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14714",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14711",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14713",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14196",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14705",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14704",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14707",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14699",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14622",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-13884",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "diff_http_429"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14625",
+    "repo": "internetarchive/openlibrary",
+    "accepted": true,
+    "reason": "accepted_post_cutoff_metadata"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14702",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14703",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14701",
+    "repo": "internetarchive/openlibrary",
+    "accepted": true,
+    "reason": "accepted_post_cutoff_metadata"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14698",
+    "repo": "internetarchive/openlibrary",
+    "accepted": true,
+    "reason": "accepted_post_cutoff_metadata"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14700",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "no_new_pytest_symbols"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14668",
+    "repo": "internetarchive/openlibrary",
+    "accepted": true,
+    "reason": "accepted_post_cutoff_metadata"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14696",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "no_python_source_delta"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14694",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14695",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "no_python_source_delta"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14692",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "no_new_pytest_symbols"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14691",
+    "repo": "internetarchive/openlibrary",
+    "accepted": true,
+    "reason": "accepted_post_cutoff_metadata"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14682",
+    "repo": "internetarchive/openlibrary",
+    "accepted": false,
+    "reason": "missing_code_or_test_split"
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14685",
+    "repo": "internetarchive/openlibrary",
+    "accepted": true,
+    "reason": "accepted_post_cutoff_metadata"
+  }
+]

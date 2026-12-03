@@ -1,0 +1,489 @@
+[
+  {
+    "task_id": "ansible__ansible-87570",
+    "docker_image": "kramak-post:19e4984facdb",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      1.5959,
+      1.7987,
+      1.6565
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "ansible__ansible-87571",
+    "docker_image": "kramak-post:53e0bee830c9",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      1.4319,
+      1.326,
+      1.3389
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "ansible__ansible-87592",
+    "docker_image": "kramak-post:b4d9907353c3",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      1.7348,
+      1.5392,
+      1.5369
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "ansible__ansible-87614",
+    "docker_image": "kramak-post:b36bee8df1b8",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      1.8443,
+      1.7589,
+      1.7767
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "ansible__ansible-87615",
+    "docker_image": "kramak-post:00bba30f1181",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      1.8622,
+      1.7918,
+      2.0185
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "ansible__ansible-87687",
+    "docker_image": "kramak-post:484591fa61ed",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      1.8888,
+      1.8859,
+      1.7922
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "instance_ansible__ansible-0fd88717c953b92ed8a50495d55e630eb5d59166-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-0fd88717c953b92ed8a50495d55e630eb5d59166-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "passed": false,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": false,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      1.2146,
+      1.3038,
+      1.3739
+    ],
+    "errors": [
+      "Reference patch failed pass 1/3: 26/30 (missing=[])",
+      "Reference patch failed pass 2/3: 26/30 (missing=[])",
+      "Reference patch failed pass 3/3: 26/30 (missing=[])"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "passed": false,
+    "errors": [
+      "docker_image_not_local"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-11c1777d56664b1acb56b387a1ad6aeadef1391d-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-11c1777d56664b1acb56b387a1ad6aeadef1391d-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "passed": false,
+    "errors": [
+      "docker_image_not_local"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-12734fa21c08a0ce8c84e533abdc560db2eb1955-v7eee2454f617569fd6889f2211f75bc02a35f9f8",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-12734fa21c08a0ce8c84e533abdc560db2eb1955-v7eee2454f617569fd6889f2211f75bc02a35f9f8",
+    "passed": false,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": false,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [],
+    "errors": [
+      "Missing ref pytest JSON report 1/3.",
+      "Missing ref pytest JSON report 2/3.",
+      "Missing ref pytest JSON report 3/3.",
+      "error: corrupt patch at line 69"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-164881d871964aa64e0f911d03ae270acbad253c-v390e508d27db7a51eece36bb6d9698b63a5b638a",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-164881d871964aa64e0f911d03ae270acbad253c-v390e508d27db7a51eece36bb6d9698b63a5b638a",
+    "passed": false,
+    "errors": [
+      "docker_image_not_local"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-185d41031660a676c43fbb781cd1335902024bfe-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-185d41031660a676c43fbb781cd1335902024bfe-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "passed": false,
+    "base_failed_as_expected": false,
+    "ref_passes_3_of_3": false,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [],
+    "errors": [
+      "Missing base pytest JSON report.",
+      "Missing ref pytest JSON report 1/3.",
+      "Missing ref pytest JSON report 2/3.",
+      "Missing ref pytest JSON report 3/3.",
+      "error: corrupt patch at line 31"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-189fcb37f973f0b1d52b555728208eeb9a6fce83-v906c969b551b346ef54a2c0b41e04f632b7b73c2",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-189fcb37f973f0b1d52b555728208eeb9a6fce83-v906c969b551b346ef54a2c0b41e04f632b7b73c2",
+    "passed": false,
+    "errors": [
+      "docker_image_not_local"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-1bd7dcf339dd8b6c50bc16670be2448a206f4fdb-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-1bd7dcf339dd8b6c50bc16670be2448a206f4fdb-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "passed": false,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": false,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      1.1374,
+      1.1099,
+      1.1966
+    ],
+    "errors": [
+      "Reference patch failed pass 1/3: 34/39 (missing=[])",
+      "Reference patch failed pass 2/3: 34/39 (missing=[])",
+      "Reference patch failed pass 3/3: 34/39 (missing=[])"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-1c06c46cc14324df35ac4f39a45fb3ccd602195d-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-1c06c46cc14324df35ac4f39a45fb3ccd602195d-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "passed": false,
+    "errors": [
+      "docker_image_not_local"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-1ee70fc272aff6bf3415357c6e13c5de5b928d9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-1ee70fc272aff6bf3415357c6e13c5de5b928d9b-v1055803c3a812189a1133297f7f5468579283f86",
+    "passed": false,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": false,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      0.5783,
+      0.6107,
+      0.6917
+    ],
+    "errors": [
+      "Reference patch failed pass 1/3: 0/11 (missing=['test/units/utils/test_isidentifier.py::test_non_ascii', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[no-dashed-names-for-you]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[pass]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[1234]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[1234abc]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[foo', 'test/units/utils/test_isidentifier.py::test_valid_identifier[foo]', 'test/units/utils/test_isidentifier.py::test_keywords_not_in_PY2', 'test/units/utils/test_isidentifier.py::test_valid_identifier[foo1_23]'])",
+      "Reference patch failed pass 2/3: 0/11 (missing=['test/units/utils/test_isidentifier.py::test_non_ascii', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[no-dashed-names-for-you]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[pass]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[1234]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[1234abc]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[foo', 'test/units/utils/test_isidentifier.py::test_valid_identifier[foo]', 'test/units/utils/test_isidentifier.py::test_keywords_not_in_PY2', 'test/units/utils/test_isidentifier.py::test_valid_identifier[foo1_23]'])",
+      "Reference patch failed pass 3/3: 0/11 (missing=['test/units/utils/test_isidentifier.py::test_non_ascii', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[no-dashed-names-for-you]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[pass]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[1234]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[1234abc]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[]', 'test/units/utils/test_isidentifier.py::test_invalid_identifier[foo', 'test/units/utils/test_isidentifier.py::test_valid_identifier[foo]', 'test/units/utils/test_isidentifier.py::test_keywords_not_in_PY2', 'test/units/utils/test_isidentifier.py::test_valid_identifier[foo1_23]'])"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-29aea9ff3466e4cd2ed00524b9e56738d568ce8b-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_ansible__ansible-29aea9ff3466e4cd2ed00524b9e56738d568ce8b-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "passed": false,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": false,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [],
+    "errors": [
+      "Missing ref pytest JSON report 1/3.",
+      "Missing ref pytest JSON report 2/3.",
+      "Missing ref pytest JSON report 3/3.",
+      "error: corrupt patch at line 100"
+    ]
+  },
+  {
+    "task_id": "instance_internetarchive__openlibrary-03095f2680f7516fca35a58e665bf2a41f006273-v8717e18970bcdc4e0d2cea3b1527752b21e74866",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-03095f2680f7516fca35a58e665bf2a41f006273-v8717e18970bcdc4e0d2cea3b1527752b21e74866",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      0.9066,
+      0.9575,
+      0.8818
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "instance_internetarchive__openlibrary-08ac40d050a64e1d2646ece4959af0c42bf6b7b5-v0f5aece3601a5b4419f7ccec1dbda2071be28ee4",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-08ac40d050a64e1d2646ece4959af0c42bf6b7b5-v0f5aece3601a5b4419f7ccec1dbda2071be28ee4",
+    "passed": false,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": false,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [],
+    "errors": [
+      "Missing ref pytest JSON report 1/3.",
+      "Missing ref pytest JSON report 2/3.",
+      "Missing ref pytest JSON report 3/3.",
+      ". Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\nerror: corrupt patch at line 90"
+    ]
+  },
+  {
+    "task_id": "instance_internetarchive__openlibrary-09865f5fb549694d969f0a8e49b9d204ef1853ca-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-09865f5fb549694d969f0a8e49b9d204ef1853ca-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      1.1332,
+      1.2249,
+      1.1829
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "instance_internetarchive__openlibrary-0a90f9f0256e4f933523e9842799e39f95ae29ce-v76304ecdb3a5954fcf13feb710e8c40fcf24b73c",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-0a90f9f0256e4f933523e9842799e39f95ae29ce-v76304ecdb3a5954fcf13feb710e8c40fcf24b73c",
+    "passed": false,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": false,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      1.1365,
+      1.1572,
+      1.1222
+    ],
+    "errors": [
+      "Reference patch failed pass 1/3: 0/34 (missing=['openlibrary/utils/tests/test_isbn.py::test_isbn_13_to_isbn_10', 'openlibrary/utils/tests/test_isbn.py::test_isbn_10_to_isbn_13', 'openlibrary/utils/tests/test_isbn.py::test_opposite_isbn', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn_returns_None', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[1841151866-1841151866]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[184115186x-184115186X]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[184115186X-184115186X]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[184-115-1866-1841151866]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[9781841151861-9781841151861]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[978-1841151861-9781841151861]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[56-None]', 'openlibrary/utils/tests/test_isbn.py::test_get_isbn_10_and_13', 'openlibrary/plugins/upstream/tests/test_utils.py::test_get_colon_only_loc_pub', 'openlibrary/plugins/upstream/tests/test_utils.py::test_get_location_and_publisher', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_splits_location_and_publisher', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[123-456-789-X', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[ISBN:', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_handles_very_short_books[5-1]', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_handles_very_short_books[4-4]', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_handles_very_short_books[3-3]', 'openlibrary/plugins/upstream/tests/test_utils.py::test_url_quote', 'openlibrary/plugins/upstream/tests/test_utils.py::test_urlencode', 'openlibrary/plugins/upstream/tests/test_utils.py::test_entity_decode', 'openlibrary/plugins/upstream/tests/test_utils.py::test_set_share_links', 'openlibrary/plugins/upstream/tests/test_utils.py::test_set_share_links_unicode', 'openlibrary/plugins/upstream/tests/test_utils.py::test_item_image', 'openlibrary/plugins/upstream/tests/test_utils.py::test_canonical_url', 'openlibrary/plugins/upstream/tests/test_utils.py::test_get_coverstore_url', 'openlibrary/plugins/upstream/tests/test_utils.py::test_reformat_html', 'openlibrary/plugins/upstream/tests/test_utils.py::test_strip_accents', 'openlibrary/plugins/upstream/tests/test_utils.py::test_get_abbrev_from_full_lang_name', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_logs_warning_when_language_has_multiple_matches[Frisian-Multiple', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_logs_warning_when_language_has_multiple_matches[Fake'])",
+      "Reference patch failed pass 2/3: 0/34 (missing=['openlibrary/utils/tests/test_isbn.py::test_isbn_13_to_isbn_10', 'openlibrary/utils/tests/test_isbn.py::test_isbn_10_to_isbn_13', 'openlibrary/utils/tests/test_isbn.py::test_opposite_isbn', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn_returns_None', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[1841151866-1841151866]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[184115186x-184115186X]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[184115186X-184115186X]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[184-115-1866-1841151866]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[9781841151861-9781841151861]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[978-1841151861-9781841151861]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[56-None]', 'openlibrary/utils/tests/test_isbn.py::test_get_isbn_10_and_13', 'openlibrary/plugins/upstream/tests/test_utils.py::test_get_colon_only_loc_pub', 'openlibrary/plugins/upstream/tests/test_utils.py::test_get_location_and_publisher', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_splits_location_and_publisher', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[123-456-789-X', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[ISBN:', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_handles_very_short_books[5-1]', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_handles_very_short_books[4-4]', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_handles_very_short_books[3-3]', 'openlibrary/plugins/upstream/tests/test_utils.py::test_url_quote', 'openlibrary/plugins/upstream/tests/test_utils.py::test_urlencode', 'openlibrary/plugins/upstream/tests/test_utils.py::test_entity_decode', 'openlibrary/plugins/upstream/tests/test_utils.py::test_set_share_links', 'openlibrary/plugins/upstream/tests/test_utils.py::test_set_share_links_unicode', 'openlibrary/plugins/upstream/tests/test_utils.py::test_item_image', 'openlibrary/plugins/upstream/tests/test_utils.py::test_canonical_url', 'openlibrary/plugins/upstream/tests/test_utils.py::test_get_coverstore_url', 'openlibrary/plugins/upstream/tests/test_utils.py::test_reformat_html', 'openlibrary/plugins/upstream/tests/test_utils.py::test_strip_accents', 'openlibrary/plugins/upstream/tests/test_utils.py::test_get_abbrev_from_full_lang_name', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_logs_warning_when_language_has_multiple_matches[Frisian-Multiple', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_logs_warning_when_language_has_multiple_matches[Fake'])",
+      "Reference patch failed pass 3/3: 0/34 (missing=['openlibrary/utils/tests/test_isbn.py::test_isbn_13_to_isbn_10', 'openlibrary/utils/tests/test_isbn.py::test_isbn_10_to_isbn_13', 'openlibrary/utils/tests/test_isbn.py::test_opposite_isbn', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn_returns_None', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[1841151866-1841151866]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[184115186x-184115186X]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[184115186X-184115186X]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[184-115-1866-1841151866]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[9781841151861-9781841151861]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[978-1841151861-9781841151861]', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[56-None]', 'openlibrary/utils/tests/test_isbn.py::test_get_isbn_10_and_13', 'openlibrary/plugins/upstream/tests/test_utils.py::test_get_colon_only_loc_pub', 'openlibrary/plugins/upstream/tests/test_utils.py::test_get_location_and_publisher', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_splits_location_and_publisher', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[123-456-789-X', 'openlibrary/utils/tests/test_isbn.py::test_normalize_isbn[ISBN:', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_handles_very_short_books[5-1]', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_handles_very_short_books[4-4]', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_handles_very_short_books[3-3]', 'openlibrary/plugins/upstream/tests/test_utils.py::test_url_quote', 'openlibrary/plugins/upstream/tests/test_utils.py::test_urlencode', 'openlibrary/plugins/upstream/tests/test_utils.py::test_entity_decode', 'openlibrary/plugins/upstream/tests/test_utils.py::test_set_share_links', 'openlibrary/plugins/upstream/tests/test_utils.py::test_set_share_links_unicode', 'openlibrary/plugins/upstream/tests/test_utils.py::test_item_image', 'openlibrary/plugins/upstream/tests/test_utils.py::test_canonical_url', 'openlibrary/plugins/upstream/tests/test_utils.py::test_get_coverstore_url', 'openlibrary/plugins/upstream/tests/test_utils.py::test_reformat_html', 'openlibrary/plugins/upstream/tests/test_utils.py::test_strip_accents', 'openlibrary/plugins/upstream/tests/test_utils.py::test_get_abbrev_from_full_lang_name', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_logs_warning_when_language_has_multiple_matches[Frisian-Multiple', 'openlibrary/plugins/importapi/tests/test_code.py::test_get_ia_record_logs_warning_when_language_has_multiple_matches[Fake'])"
+    ]
+  },
+  {
+    "task_id": "instance_internetarchive__openlibrary-0d13e6b4bf80bced6c0946b969b9a1b6963f6bce-v76304ecdb3a5954fcf13feb710e8c40fcf24b73c",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-0d13e6b4bf80bced6c0946b969b9a1b6963f6bce-v76304ecdb3a5954fcf13feb710e8c40fcf24b73c",
+    "passed": false,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": false,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      0.9271,
+      0.9694,
+      0.9605
+    ],
+    "errors": [
+      "Reference patch failed pass 1/3: 0/10 (missing=['openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Dr.', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[dr.', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Dr', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[M.', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Mr', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Mr.', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[monsieur', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Anicet-Bourgeois', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Doctor', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[John'])",
+      "Reference patch failed pass 2/3: 0/10 (missing=['openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Dr.', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[dr.', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Dr', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[M.', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Mr', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Mr.', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[monsieur', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Anicet-Bourgeois', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Doctor', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[John'])",
+      "Reference patch failed pass 3/3: 0/10 (missing=['openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Dr.', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[dr.', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Dr', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[M.', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Mr', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Mr.', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[monsieur', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Anicet-Bourgeois', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[Doctor', 'openlibrary/catalog/add_book/tests/test_load_book.py::TestImportAuthor::test_author_importer_drops_honorifics[John'])"
+    ]
+  },
+  {
+    "task_id": "instance_internetarchive__openlibrary-0dc5b20fa186f9714f8a838178597e69f549d026-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-0dc5b20fa186f9714f8a838178597e69f549d026-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      1.0575,
+      0.9267,
+      1.0239
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "instance_internetarchive__openlibrary-111347e9583372e8ef91c82e0612ea437ae3a9c9-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-111347e9583372e8ef91c82e0612ea437ae3a9c9-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      1.3038,
+      1.1433,
+      1.0584
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "instance_internetarchive__openlibrary-123e6e5e1c85b9c07d1e98f70bfc480bc8016890-v2733ff199fb72f0d033a30dc62cb0a4742e3a7f4",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-123e6e5e1c85b9c07d1e98f70bfc480bc8016890-v2733ff199fb72f0d033a30dc62cb0a4742e3a7f4",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      0.8947,
+      0.9144,
+      1.0739
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "instance_internetarchive__openlibrary-1351c59fd43689753de1fca32c78d539a116ffc1-v29f82c9cf21d57b242f8d8b0e541525d259e2d63",
+    "docker_image": "ghcr.io/scaleapi/swe-bench_pro-v2:instance_internetarchive__openlibrary-1351c59fd43689753de1fca32c78d539a116ffc1-v29f82c9cf21d57b242f8d8b0e541525d259e2d63",
+    "passed": false,
+    "base_failed_as_expected": false,
+    "ref_passes_3_of_3": false,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [],
+    "errors": [
+      "Missing base pytest JSON report.",
+      "Missing ref pytest JSON report 1/3.",
+      "Missing ref pytest JSON report 2/3.",
+      "Missing ref pytest JSON report 3/3.",
+      "log/add_book/tests/test_match.py:1\nerror: openlibrary/catalog/add_book/tests/test_match.py: patch does not apply\nerror: patch failed: openlibrary/catalog/merge/tests/test_merge_marc.py:208\nerror: openlibrary/catalog/merge/tests/test_merge_marc.py: patch does not apply\nerror: patch failed: openlibrary/tests/catalog/test_utils.py:1\nerror: openlibrary/tests/catalog/test_utils.py: patch does not apply"
+    ]
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14625",
+    "docker_image": "kramak-post:f842719fa5e9",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      6.1303,
+      6.0773,
+      5.6753
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14708",
+    "docker_image": "kramak-post:d3e7660eac48",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      4.3836,
+      4.4098,
+      4.2981
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14725",
+    "docker_image": "kramak-post:47f9e04d937c",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      4.7758,
+      4.5232,
+      4.8979
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14743",
+    "docker_image": "kramak-post:e373c3c2cead",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      5.1543,
+      5.0254,
+      5.3188
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14744",
+    "docker_image": "kramak-post:eb11914053a7",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      4.7268,
+      4.7778,
+      4.8635
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14762",
+    "docker_image": "kramak-post:f12881cea41d",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      5.2269,
+      5.4051,
+      4.8207
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14763",
+    "docker_image": "kramak-post:f1e455b552b6",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      4.8666,
+      4.866,
+      4.8743
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14764",
+    "docker_image": "kramak-post:9d1229778e9a",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      5.4663,
+      5.0073,
+      5.2435
+    ],
+    "errors": []
+  },
+  {
+    "task_id": "internetarchive__openlibrary-14766",
+    "docker_image": "kramak-post:f5c84245cba8",
+    "passed": true,
+    "base_failed_as_expected": true,
+    "ref_passes_3_of_3": true,
+    "hidden_tests_absent": true,
+    "run_durations_sec": [
+      5.6817,
+      5.6836,
+      5.815
+    ],
+    "errors": []
+  }
+]

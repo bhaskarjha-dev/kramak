@@ -1,0 +1,59 @@
+[build-system]
+requires = ["uv_build>=0.9.0,<0.14.0"]
+build-backend = "uv_build"
+
+[project]
+name = "kramak-bench"
+version = "0.1.0"
+description = "Controlled benchmark harness measuring repository context and process interventions for coding agents."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.14,<3.15"
+dependencies = [
+  "datasets==5.2.0",
+  "httpx>=0.28.1,<1.0.0",
+  "inspect-ai==0.3.292",
+  "inspect-swe==0.3.3",
+  "jsonschema==4.26.0",
+  "pydantic==2.14.4",
+  "pyyaml>=6.0.2,<7.0.0",
+  "scipy==1.18.1",
+]
+
+[dependency-groups]
+dev = [
+  "anyio==4.16.0",
+  "hypothesis==6.170.23",
+  "prek==0.5.12",
+  "pyrefly==1.5.0",
+  "pytest==9.2.0",
+  "ruff==0.17.6",
+]
+
+[project.scripts]
+kramak-bench = "kramak_bench.cli:main"
+
+[tool.uv]
+package = true
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF", "S", "ASYNC"]
+ignore = ["S101", "S603", "S607"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["S105", "S106", "S108"]
+
+[tool.pyrefly]
+project-includes = ["src", "tests", "fixtures"]
+search-path = ["src", "."]
+python-version = "3.14"
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+addopts = "-ra"

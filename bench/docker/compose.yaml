@@ -1,0 +1,18 @@
+services:
+  default:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.base
+    command: ["sleep", "infinity"]
+    init: true
+    working_dir: /workspace
+    user: "1000:1000"
+    network_mode: bridge
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - ../../.kramak:/opt/kramak_v1_1_0/.kramak:ro
+    mem_limit: 4g
+    cpus: 2.0

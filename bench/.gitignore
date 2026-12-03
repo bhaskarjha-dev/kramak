@@ -1,0 +1,26 @@
+# Virtual environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.mypy_cache/
+.pyrefly/
+
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+cost/local_*
+
+# Large binary artifacts and raw traces (stored externally, verified via manifest)
+*.eval
+*.tar.zst
+*.tar.gz
+*.zip
+.work/
+.tmp_repos/
+raw_traces/
+CONTRACT.md

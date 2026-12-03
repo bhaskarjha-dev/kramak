@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kramak.dev/contracts/c2_results.schema.json",
+  "title": "KramakBenchResults",
+  "description": "C2.v0.2 aggregated evaluation results contract for Kramak Bench.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "suite",
+    "dataset_version",
+    "preregistration_tag",
+    "commit_sha",
+    "execution_window",
+    "price_table_date",
+    "price_table_sha256",
+    "seeds",
+    "pilot_budget",
+    "run_config",
+    "metrics",
+    "comparisons"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "c2.v0.2" },
+    "suite": { "type": "string", "minLength": 1 },
+    "dataset_version": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "preregistration_tag": { "type": "string", "minLength": 1 },
+    "commit_sha": { "type": "string", "pattern": "^[0-9a-f]{7,40}$" },
+    "execution_window": {
+      "type": "object",
+      "required": ["start", "end"],
+      "properties": {
+        "start": { "type": "string", "format": "date-time" },
+        "end": { "type": "string", "format": "date-time" }
+      },
+      "additionalProperties": false
+    },
+    "price_table_date": { "type": "string", "format": "date" },
+    "price_table_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "seeds": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "integer" }
+    },
+    "pilot_budget": {
+      "type": "object",
+      "required": ["pilot_tasks", "cap_inr", "list_cost_inr", "cash_paid_inr", "locked_task_count"],
+      "properties": {
+        "pilot_tasks": { "type": "integer", "minimum": 0 },
+        "cap_inr": { "type": "number", "minimum": 0 },
+        "list_cost_inr": { "type": "number", "minimum": 0 },
+        "cash_paid_inr": { "type": "number", "minimum": 0 },
+        "locked_task_count": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": false
+    },
+    "run_config": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "agent",
+          "cli_name",
+          "cli_version",
+          "resolved_model_id",
+          "routing_mode",
+          "sandbox_image_digest",
+          "token_limit",
+          "turn_limit",
+          "working_time_limit_sec"
+        ],
+        "properties": {
+          "agent": { "type": "string", "enum": ["claude_code", "codex_cli"] },
+          "cli_name": { "type": "string", "minLength": 1 },
+          "cli_version": { "type": "string", "minLength": 1 },
+          "resolved_model_id": { "type": "string", "minLength": 1 },
+          "routing_mode": { "type": "string", "minLength": 1 },
+          "sandbox_image_digest": { "type": "string", "minLength": 1 },
+          "token_limit": { "type": "integer", "minimum": 1 },
+          "turn_limit": { "type": "integer", "minimum": 1 },
+          "working_time_limit_sec": { "type": "integer", "minimum": 1 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "metrics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "agent", "condition", "stratum", "value", "interval", "n_tasks", "n_runs"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "enum": [
+              "pass_hat_1",
+              "pass_hat_2",
+              "pass_hat_3",
+              "test_pass_share",
+              "out_of_scope_files",
+              "out_of_scope_run_share",
+              "rework_line_share",
+              "steps_count",
+              "tokens_total",
+              "tokens_input",
+              "tokens_cached",
+              "tokens_output",
+              "cost_list_inr",
+              "cost_list_usd",
+              "working_minutes",
+              "wall_minutes",
+              "truncated_share",
+              "kramak_schema_compliant_share"
+            ]
+          },
+          "agent": { "type": "string", "enum": ["claude_code", "codex_cli"] },
+          "condition": { "type": "string", "enum": ["none", "plain", "kramak", "spec_tool"] },
+          "stratum": { "type": "string", "enum": ["post_cutoff", "swebench_pro_v2", "pooled", "fixture"] },
+          "value": { "type": "number" },
+          "interval": {
+            "type": "object",
+            "required": ["low", "high", "method", "resamples", "level"],
+            "properties": {
+              "low": { "type": "number" },
+              "high": { "type": "number" },
+              "method": { "type": "string", "enum": ["bca", "percentile", "degenerate"] },
+              "resamples": { "type": "integer", "minimum": 100 },
+              "level": { "type": "number", "minimum": 0.5, "maximum": 0.999 }
+            },
+            "additionalProperties": false
+          },
+          "n_tasks": { "type": "integer", "minimum": 1 },
+          "n_runs": { "type": "integer", "minimum": 1 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "comparisons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "contrast",
+          "agent",
+          "stratum",
+          "metric",
+          "value",
+          "paired_interval",
+          "standardized_effect",
+          "mde_80pct_power"
+        ],
+        "properties": {
+          "contrast": {
+            "type": "string",
+            "enum": [
+              "kramak_vs_plain",
+              "spec_tool_vs_plain",
+              "plain_vs_none",
+              "kramak_vs_none",
+              "kramak_vs_spec_tool"
+            ]
+          },
+          "agent": { "type": "string", "enum": ["claude_code", "codex_cli"] },
+          "stratum": { "type": "string", "enum": ["post_cutoff", "swebench_pro_v2", "pooled", "fixture"] },
+          "metric": { "type": "string", "minLength": 1 },
+          "value": { "type": "number" },
+          "paired_interval": {
+            "type": "object",
+            "required": ["low", "high", "method", "resamples", "level"],
+            "properties": {
+              "low": { "type": "number" },
+              "high": { "type": "number" },
+              "method": { "type": "string", "enum": ["bca", "percentile", "degenerate"] },
+              "resamples": { "type": "integer", "minimum": 100 },
+              "level": { "type": "number", "minimum": 0.5, "maximum": 0.999 }
+            },
+            "additionalProperties": false
+          },
+          "standardized_effect": { "type": "number" },
+          "mde_80pct_power": { "type": "number", "minimum": 0 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "reproduction_2602_11988": {
+      "type": ["object", "null"]
+    },
+    "derived_from": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "sha256"],
+        "properties": {
+          "path": { "type": "string", "minLength": 1 },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

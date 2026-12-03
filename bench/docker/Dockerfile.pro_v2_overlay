@@ -1,0 +1,36 @@
+# syntax=docker/dockerfile:1.7
+ARG BASE_IMAGE=ghcr.io/scaleapi/swe-bench_pro-v2:latest
+ARG TOOLS_IMAGE=kramak-bench:tools
+FROM ${TOOLS_IMAGE} AS tools
+FROM ${BASE_IMAGE}
+
+USER root
+ENV DEBIAN_FRONTEND=noninteractive
+
+COPY --from=tools /usr/bin/node /usr/local/bin/node
+COPY --from=tools /usr/lib/node_modules /usr/lib/node_modules
+COPY --from=tools /usr/local/bin/uv /usr/local/bin/uv
+COPY --from=tools /usr/local/bin/uvx /usr/local/bin/uvx
+COPY --from=tools /opt/uv /opt/uv
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      bash \
+      ca-certificates \
+      git \
+      libatomic1 \
+      ripgrep \
+    && rm -rf /var/lib/apt/lists/* \
+    && ln -sf /usr/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe /usr/local/bin/claude \
+    && ln -sf /usr/lib/node_modules/@openai/codex/bin/codex.js /usr/local/bin/codex \
+    && ln -sf /opt/uv/bin/specify /usr/local/bin/specify \
+    && chmod +x /usr/local/bin/claude /usr/local/bin/codex /usr/local/bin/specify /usr/local/bin/node \
+    && if ! id -u 1000 >/dev/null 2>&1; then \
+         useradd --create-home --uid 1000 --shell /bin/bash benchuser; \
+       fi \
+    && mkdir -p /app /workspace \
+    && chown -R 1000:1000 /app /workspace \
+    && git config --system --add safe.directory /app \
+    && git config --system --add safe.directory /workspace
+
+USER 1000:1000
+WORKDIR /app
