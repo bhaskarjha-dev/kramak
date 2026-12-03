@@ -25,3 +25,6 @@ dist/
 .kramak/state.json.wal
 
 temp/
+# Private planning documents - never commit
+.spec/
+CONTRACT.md
